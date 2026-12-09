@@ -1,0 +1,3389 @@
+/* Layer geometry from the 1512 px Figma desktop mockups. */
+
+.desktop-frame {
+    position: relative;
+    width: 1512px;
+    height: var(--frame-height);
+    margin-inline: auto;
+    overflow: hidden;
+    background: var(--page-background);
+    zoom: var(--desktop-scale, 1);
+}
+
+.desktop-frame main { width: 100%; height: 100%; }
+
+.desktop-navigation {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.desktop-navigation a,
+.desktop-navigation button,
+.desktop-dropdown { pointer-events: auto; }
+
+.desktop-navigation > :is(a, button):is(:hover, :focus-visible, [aria-current="page"], [aria-expanded="true"])::after {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    width: 44px;
+    height: 2px;
+    translate: -50% 0;
+    background: #b3a7a2;
+    content: "";
+}
+
+.desktop-navigation a[href="index.html"]::after { display: none; }
+
+.desktop-dropdown {
+    position: absolute;
+    min-width: 170px;
+    padding: 6px;
+    border: 1px solid #b3a7a2;
+    background: var(--page-background);
+    color: #5a4f4f;
+    font: 22px "Libertinus Serif Display", Georgia, serif;
+}
+
+.desktop-dropdown a {
+    display: block;
+    padding: 9px 13px;
+    text-decoration: none;
+}
+
+.desktop-dropdown a:is(:hover, :focus-visible, [aria-current="page"]) {
+    background: #5a4f4f;
+    color: white;
+}
+
+.desktop-frame .desktop-project-link {
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    color: white;
+    font: 24px "Libertinus Serif Display", Georgia, serif;
+    text-decoration: none;
+}
+
+.desktop-frame .desktop-project-link:is(:hover, :focus-visible) {
+    background-color: var(--button-hover);
+}
+
+.desktop-mail,
+.desktop-phone-link {
+    position: relative;
+    z-index: 1;
+}
+
+.home-projects:has(> .desktop-home-projects-link:is(:hover, :focus-visible)) > .desktop-home-projects-background {
+    background-color: var(--button-hover);
+}
+
+.desktop-home-define-icon-background {
+    position: absolute;
+    left: calc(16.67% + 105px);
+    width: 214px;
+    height: 214px;
+    top: 2229px;
+}
+
+.desktop-home-step-icon-background-image {
+    position: absolute;
+    display: block;
+    inset: 0;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+.desktop-home-design-icon-background {
+    position: absolute;
+    left: calc(41.67% + 19px);
+    width: 214px;
+    height: 214px;
+    top: 2233px;
+}
+
+.desktop-home-portrait {
+    position: absolute;
+    height: 767px;
+    left: 0;
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 264px;
+    width: 1513px;
+}
+
+.desktop-image-crop {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.desktop-home-portrait-image {
+    position: absolute;
+    height: 262.55%;
+    left: 0;
+    max-width: none;
+    top: -55.35%;
+    width: 100%;
+}
+
+.desktop-home-header-artwork {
+    position: absolute;
+    height: 177px;
+    left: 50px;
+    top: 44px;
+    width: 1343px;
+}
+
+.desktop-header-logo {
+    position: absolute;
+    aspect-ratio: 2172/724;
+    left: 0;
+    right: 64.11%;
+    top: 0;
+}
+
+.desktop-cover-image {
+    position: absolute;
+    inset: 0;
+    max-width: none;
+    object-fit: cover;
+    pointer-events: none;
+    width: 100%;
+    height: 100%;
+}
+
+.desktop-nav-projects-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    inset: 33.33% 27.25% 0 56.59%;
+    line-height: normal;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+}
+
+.desktop-nav-overview-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    inset: 33.33% 45.64% 24.86% 37.97%;
+    line-height: normal;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+}
+
+.desktop-nav-contact-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    inset: 33.33% 12.14% 23.16% 73.94%;
+    line-height: normal;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+}
+
+.desktop-nav-hobbies-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    inset: 32.77% 0 42.37% 92.48%;
+    line-height: normal;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+}
+
+.desktop-home-newspaper-photo {
+    position: absolute;
+    height: 626px;
+    left: calc(8.33% + 35px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 1223px;
+    width: 488px;
+}
+
+.desktop-home-newspaper-image {
+    position: absolute;
+    height: 138.68%;
+    left: -21.2%;
+    max-width: none;
+    top: -26.84%;
+    width: 142.41%;
+}
+
+.desktop-home-editorial-collage {
+    position: absolute;
+    height: 626px;
+    left: calc(58.33% - 19px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 1223px;
+    width: 488px;
+}
+
+.desktop-home-editorial-collage-image {
+    position: absolute;
+    height: 136.89%;
+    left: -3.5%;
+    max-width: none;
+    top: -18.37%;
+    width: 117.06%;
+}
+
+.desktop-home-collage-floral {
+    position: absolute;
+    display: flex;
+    height: 681.363px;
+    align-items: center;
+    justify-content: center;
+    left: calc(91.67% - 24.39px);
+    top: 1206.48px;
+    width: 152.802px;
+}
+
+.desktop-home-collage-floral-rotation {
+    flex: none;
+    rotate: 0.14deg;
+}
+
+.desktop-home-collage-floral-box {
+    height: 680.996px;
+    position: relative;
+    width: 151.14px;
+}
+
+.desktop-home-collage-floral-image {
+    position: absolute;
+    height: 171.77%;
+    left: -234.45%;
+    max-width: none;
+    top: -57.58%;
+    width: 435.94%;
+}
+
+.desktop-home-projects-background {
+    position: absolute;
+    background-color: #b3a7a2;
+    height: 66px;
+    left: calc(66.67% - 28px);
+    top: 1911px;
+    width: 371px;
+}
+
+.desktop-home-projects-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 42px;
+    line-height: normal;
+    left: calc(66.67% - 8px);
+    font-style: normal;
+    font-size: 36px;
+    color: white;
+    top: 1923px;
+    width: 252px;
+}
+
+.desktop-home-projects-arrow {
+    position: absolute;
+    display: flex;
+    height: 21.313px;
+    align-items: center;
+    justify-content: center;
+    left: calc(83.33% + 17px);
+    top: 1933.69px;
+    width: 47.488px;
+}
+
+.desktop-home-projects-arrow-rotation {
+    flex: none;
+    rotate: -24.17deg;
+}
+
+.desktop-home-projects-arrow-box {
+    height: 0;
+    position: relative;
+    width: 52.052px;
+}
+
+.desktop-home-projects-arrow-inset {
+    position: absolute;
+    inset: -7.36px -1.92% -7.36px 0;
+}
+
+.desktop-ornament-svg {
+    display: block;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+}
+
+.desktop-home-process-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 170px;
+    line-height: normal;
+    left: calc(25% + 109px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 96px;
+    top: 2043px;
+    width: 779px;
+}
+
+.desktop-home-process-underline {
+    position: absolute;
+    height: 0;
+    left: calc(25% + 133.98px);
+    top: 2145.5px;
+    width: 605.04px;
+}
+
+.desktop-ornament-inset {
+    position: absolute;
+    inset: -1px 0 0 0;
+}
+
+.desktop-home-research-icon-background {
+    position: absolute;
+    left: 64px;
+    width: 214px;
+    height: 214px;
+    top: 2229px;
+}
+
+.desktop-home-define-icon {
+    position: absolute;
+    height: 138px;
+    left: calc(16.67% + 120px);
+    top: 2261px;
+    width: 182px;
+}
+
+.desktop-home-define-icon-image {
+    position: absolute;
+    height: 142.13%;
+    left: 0;
+    max-width: none;
+    top: -15.23%;
+    width: 100%;
+}
+
+.desktop-home-design-icon {
+    position: absolute;
+    left: calc(41.67% + 50px);
+    width: 138px;
+    height: 138px;
+    top: 2266px;
+}
+
+.desktop-home-develop-icon-background {
+    position: absolute;
+    left: calc(58.33% + 60px);
+    width: 214px;
+    height: 214px;
+    top: 2233px;
+}
+
+.desktop-home-develop-icon {
+    position: absolute;
+    height: 138px;
+    left: calc(58.33% + 75px);
+    top: 2252px;
+    width: 184px;
+}
+
+.desktop-home-develop-icon-image {
+    position: absolute;
+    height: 125.56%;
+    left: -17.51%;
+    max-width: none;
+    top: 0;
+    width: 136.7%;
+}
+
+.desktop-home-launch-icon-background {
+    position: absolute;
+    left: calc(83.33% - 26px);
+    width: 214px;
+    height: 214px;
+    top: 2233px;
+}
+
+.desktop-home-research-icon {
+    position: absolute;
+    height: 138px;
+    left: 122px;
+    top: 2262px;
+    width: 97px;
+}
+
+.desktop-home-research-icon-image {
+    position: absolute;
+    height: 109.84%;
+    left: -140.49%;
+    max-width: none;
+    top: 0;
+    width: 385.64%;
+}
+
+.desktop-home-launch-icon {
+    position: absolute;
+    display: flex;
+    height: 139.231px;
+    align-items: center;
+    justify-content: center;
+    left: calc(83.33% + 13px);
+    top: 2265px;
+    width: 136.935px;
+}
+
+.desktop-home-launch-icon-rotation {
+    flex: none;
+    rotate: -0.52deg;
+}
+
+.desktop-home-launch-icon-box {
+    height: 138px;
+    position: relative;
+    width: 135.683px;
+}
+
+.desktop-home-launch-icon-image {
+    position: absolute;
+    height: 100%;
+    left: -9.27%;
+    max-width: none;
+    top: 0;
+    width: 152.68%;
+}
+
+.desktop-home-research-ornament {
+    position: absolute;
+    display: flex;
+    height: 0.503px;
+    align-items: center;
+    justify-content: center;
+    left: 99px;
+    top: 2642px;
+    width: 145px;
+}
+
+.desktop-home-research-ornament-rotation {
+    flex: none;
+    rotate: 0.2deg;
+}
+
+.desktop-home-research-ornament-box {
+    height: 0;
+    position: relative;
+    width: 145.001px;
+}
+
+.desktop-home-research-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 156px;
+    line-height: normal;
+    left: 170.5px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2528px;
+    width: 163px;
+}
+
+.desktop-home-research-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    height: 23px;
+    line-height: normal;
+    left: 170.5px;
+    color: #5a4f4f;
+    font-size: 32px;
+    text-align: center;
+    top: 2457px;
+    width: 207px;
+}
+
+.desktop-home-define-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(16.67% + 135px);
+    top: 2643px;
+    width: 145.014px;
+}
+
+.desktop-home-design-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(41.67% + 53px);
+    top: 2643px;
+    width: 145.014px;
+}
+
+.desktop-home-launch-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(83.33% + 8px);
+    top: 2643px;
+    width: 145.014px;
+}
+
+.desktop-home-develop-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(58.33% + 94px);
+    top: 2643px;
+    width: 145.014px;
+}
+
+.desktop-home-design-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 104px;
+    line-height: normal;
+    left: calc(41.67% + 125.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2528px;
+    width: 145px;
+}
+
+.desktop-home-define-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 143px;
+    line-height: normal;
+    left: calc(16.67% + 210.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2528px;
+    width: 151px;
+}
+
+.desktop-home-define-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    height: 23px;
+    line-height: normal;
+    left: calc(25% + 37px);
+    color: #5a4f4f;
+    font-size: 32px;
+    top: 2462px;
+    width: 171px;
+}
+
+.desktop-home-design-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    height: 83px;
+    line-height: normal;
+    left: calc(41.67% + 90px);
+    color: #5a4f4f;
+    font-size: 32px;
+    top: 2466px;
+    width: 177px;
+}
+
+.desktop-home-develop-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    height: 40px;
+    line-height: normal;
+    left: calc(58.33% + 167px);
+    color: #5a4f4f;
+    font-size: 32px;
+    text-align: center;
+    top: 2472px;
+    width: 176px;
+}
+
+.desktop-home-develop-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 212px;
+    line-height: normal;
+    left: calc(58.33% + 170px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2526px;
+    width: 188px;
+}
+
+.desktop-home-launch-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 400;
+    height: 71px;
+    line-height: 0;
+    left: calc(83.33% + 80.5px);
+    color: #5a4f4f;
+    font-size: 0px;
+    text-align: center;
+    top: 2478px;
+    width: 195px;
+}
+
+.desktop-home-launch-heading-text {
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    line-height: normal;
+    font-size: 32px;
+}
+
+.desktop-home-launch-heading-space {
+    font-family: "Imbue", Georgia, serif;
+    font-weight: 800;
+    line-height: normal;
+    font-size: 24px;
+}
+
+.desktop-home-launch-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 160px;
+    line-height: normal;
+    left: calc(83.33% + 80.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2532px;
+    width: 195px;
+}
+
+.desktop-home-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 2829px;
+    width: 1512px;
+}
+
+.desktop-home-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 2939px;
+    width: 337px;
+}
+
+.desktop-text-first-line {
+    line-height: normal;
+    margin-bottom: 0;
+}
+
+.desktop-text-following-line {
+    line-height: normal;
+}
+
+.desktop-home-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 2918px;
+}
+
+.desktop-home-process-floral {
+    position: absolute;
+    height: 409px;
+    left: calc(75% + 79px);
+    top: 2420px;
+    width: 347px;
+}
+
+.desktop-pigerne-header-floral-image,
+.desktop-contact-header-floral-image,
+.desktop-home-process-floral-image,
+.desktop-fritid-cropped-floral-image,
+.desktop-website-floral-image {
+    position: absolute;
+    height: 150.5%;
+    left: -0.01%;
+    max-width: none;
+    top: -50.45%;
+    width: 100.02%;
+}
+
+.desktop-home-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(75% - 37px);
+    top: 2793px;
+    width: 580px;
+}
+
+.desktop-nav-indicators {
+    position: absolute;
+    height: 149px;
+    left: 0;
+    top: 0;
+    width: 1512px;
+}
+
+.desktop-home-nav-hobbies-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1382px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 101px;
+    white-space: nowrap;
+}
+
+.desktop-home-nav-projects-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1003px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 101px;
+    white-space: nowrap;
+}
+
+.desktop-home-nav-home-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 140px;
+    left: 50px;
+    top: 44px;
+    width: 482px;
+}
+
+.desktop-home-nav-overview-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 600px;
+    top: 86px;
+    width: 140px;
+}
+
+.desktop-home-nav-projects-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 829px;
+    top: 86px;
+    width: 194px;
+}
+
+.desktop-home-nav-contact-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1059px;
+    top: 86px;
+    width: 148px;
+}
+
+.desktop-home-nav-hobbies-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1292px;
+    top: 86px;
+    width: 116px;
+}
+
+.desktop-home-projects-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 66px;
+    left: calc(66.67% - 28px);
+    top: 1911px;
+    width: 371px;
+}
+
+.desktop-dmju-header-artwork {
+    position: absolute;
+    height: 177px;
+    left: 84px;
+    top: 39px;
+    width: 1343px;
+}
+
+.desktop-overview-portrait {
+    position: absolute;
+    height: 499px;
+    left: calc(8.33% + 55px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 302px;
+    width: 448px;
+}
+
+.desktop-overview-portrait-image {
+    position: absolute;
+    height: 100.03%;
+    left: -11.91%;
+    max-width: none;
+    top: -0.01%;
+    width: 162.11%;
+}
+
+.desktop-overview-welcome {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 143px;
+    line-height: normal;
+    left: calc(50% + 292.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 297px;
+    width: 565px;
+}
+
+.desktop-overview-design-intro {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 409px;
+    line-height: 0;
+    left: calc(50% + 291.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 485px;
+    width: 565px;
+    white-space: pre-wrap;
+}
+
+.desktop-overview-intro-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 55px);
+    top: 178.75px;
+    width: 331px;
+}
+
+.desktop-overview-header-floral {
+    position: absolute;
+    display: flex;
+    height: 452.89px;
+    align-items: center;
+    justify-content: center;
+    left: -69px;
+    top: -10px;
+    width: 217.292px;
+}
+
+.desktop-overview-header-floral-rotation,
+.desktop-dmju-floral-rotation {
+    flex: none;
+    rotate: 179.72deg;
+}
+
+.desktop-overview-header-floral-box,
+.desktop-dmju-header-floral-box {
+    height: 451.85px;
+    position: relative;
+    width: 215.098px;
+}
+
+.desktop-overview-header-floral-image,
+.desktop-dmju-header-floral-image {
+    position: absolute;
+    height: 179.83%;
+    left: -112.77%;
+    max-width: none;
+    top: -79.78%;
+    width: 212.78%;
+}
+
+.desktop-overview-school-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 160px;
+    line-height: normal;
+    left: 342.5px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 887px;
+    width: 753px;
+}
+
+.desktop-overview-school-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 107px;
+    line-height: normal;
+    left: calc(8.33% + 63px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1033px;
+    width: 1190px;
+}
+
+.desktop-overview-school-side-floral {
+    position: absolute;
+    height: 505px;
+    left: calc(83.33% + 24px);
+    top: 766px;
+    width: 279px;
+}
+
+.desktop-overview-school-side-floral-image {
+    position: absolute;
+    height: 209.18%;
+    left: -112.77%;
+    max-width: none;
+    top: -92.79%;
+    width: 212.78%;
+}
+
+.desktop-overview-school-ornament {
+    position: absolute;
+    display: flex;
+    height: 0.999px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 62px);
+    top: 947.76px;
+    width: 332px;
+}
+
+.desktop-overview-school-ornament-rotation,
+.desktop-dmju-process-ornament-rotation {
+    flex: none;
+    rotate: 0.17deg;
+}
+
+.desktop-overview-school-ornament-box {
+    height: 0;
+    position: relative;
+    width: 332.002px;
+}
+
+.desktop-pigerne-role-ornament-inset,
+.desktop-overview-school-ornament-inset,
+.desktop-role-ornament-inset {
+    position: absolute;
+    inset: -0.5px 0;
+}
+
+.desktop-overview-dmju-preview {
+    position: absolute;
+    left: calc(8.33% + 55px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    width: 448px;
+    height: 448px;
+    top: 1201px;
+}
+
+.desktop-overview-pigerne-preview {
+    position: absolute;
+    left: calc(58.33% + 1px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    width: 448px;
+    height: 448px;
+    top: 1201px;
+}
+
+.desktop-overview-pigerne-image {
+    position: absolute;
+    height: 100%;
+    left: -15.23%;
+    max-width: none;
+    top: 0;
+    width: 156.37%;
+}
+
+.desktop-overview-dmju-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 80px;
+    line-height: normal;
+    left: calc(8.33% + 55px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1671px;
+    width: 478px;
+}
+
+.desktop-overview-pigerne-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 50px;
+    line-height: normal;
+    left: calc(58.33% + 1px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1674px;
+    width: 496px;
+}
+
+.desktop-overview-pigerne-button-art {
+    position: absolute;
+    background-color: #5a4f4f;
+    height: 101px;
+    left: calc(58.33% + 1px);
+    top: 1749px;
+    width: 448px;
+}
+
+.desktop-overview-art-nouveau-button-art {
+    position: absolute;
+    background-color: #5a4f4f;
+    height: 101px;
+    left: calc(8.33% + 55px);
+    top: 2548px;
+    width: 448px;
+}
+
+.desktop-overview-hobbies-button-art {
+    position: absolute;
+    background-color: #5a4f4f;
+    height: 101px;
+    left: calc(8.33% + 62px);
+    top: 3320px;
+    width: 448px;
+}
+
+.desktop-overview-art-nouveau-button-arrow {
+    position: absolute;
+    display: flex;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    left: calc(33.33% + 56px);
+    top: 2586px;
+    width: 44px;
+}
+
+.desktop-overview-button-arrow-rotation {
+    flex: none;
+    rotate: -26.57deg;
+}
+
+.desktop-overview-button-arrow-box {
+    height: 4.472px;
+    position: relative;
+    width: 46.957px;
+}
+
+.desktop-overview-button-arrow-inset {
+    position: absolute;
+    inset: -150.54% -2.13% -77.52% -0.2%;
+}
+
+.desktop-overview-art-nouveau-button-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 50px;
+    line-height: normal;
+    left: calc(8.33% + 90px);
+    font-style: normal;
+    font-size: 32px;
+    color: white;
+    top: 2577px;
+    width: 332px;
+}
+
+.desktop-overview-pigerne-button-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 50px;
+    line-height: normal;
+    left: calc(58.33% + 40px);
+    font-style: normal;
+    font-size: 32px;
+    color: white;
+    top: 1782px;
+    width: 332px;
+}
+
+.desktop-overview-pigerne-button-arrow {
+    position: absolute;
+    display: flex;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    left: calc(83.33% + 2px);
+    top: 1782px;
+    width: 44px;
+}
+
+.desktop-overview-dmju-button-art {
+    position: absolute;
+    background-color: #5a4f4f;
+    height: 101px;
+    left: calc(8.33% + 55px);
+    top: 1749px;
+    width: 448px;
+}
+
+.desktop-overview-dmju-button-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 50px;
+    line-height: normal;
+    left: calc(8.33% + 94px);
+    font-style: normal;
+    font-size: 32px;
+    color: white;
+    top: 1782px;
+    width: 332px;
+}
+
+.desktop-overview-dmju-button-arrow {
+    position: absolute;
+    display: flex;
+    height: 25px;
+    align-items: center;
+    justify-content: center;
+    left: calc(33.33% + 56px);
+    top: 1782px;
+    width: 44px;
+}
+
+.desktop-overview-art-nouveau-preview {
+    position: absolute;
+    left: calc(8.33% + 55px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    width: 448px;
+    height: 448px;
+    top: 2000px;
+}
+
+.desktop-overview-art-nouveau-image {
+    position: absolute;
+    height: 119.1%;
+    left: -19.65%;
+    max-width: none;
+    top: -17.94%;
+    width: 211.14%;
+}
+
+.desktop-overview-nails-preview {
+    position: absolute;
+    left: calc(58.33% - 2px);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    width: 448px;
+    height: 448px;
+    top: 2973px;
+}
+
+.desktop-overview-nails-image {
+    position: absolute;
+    height: 317.18%;
+    left: -42.02%;
+    max-width: none;
+    top: -128.84%;
+    width: 177.64%;
+}
+
+.desktop-overview-school-floral {
+    position: absolute;
+    display: flex;
+    height: 1045.453px;
+    align-items: center;
+    justify-content: center;
+    left: -5.79px;
+    top: 1694px;
+    width: 237.409px;
+}
+
+.desktop-overview-school-floral-rotation {
+    flex: none;
+    rotate: -179.69deg;
+}
+
+.desktop-overview-school-floral-box {
+    height: 1044.212px;
+    position: relative;
+    width: 231.753px;
+}
+
+.desktop-overview-art-nouveau-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 79px;
+    line-height: normal;
+    left: calc(8.33% + 55px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2480px;
+    width: 547px;
+}
+
+.desktop-overview-hobbies-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 33px;
+    line-height: normal;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    top: 2817px;
+    width: 1485px;
+}
+
+.desktop-overview-hobbies-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 383px;
+    line-height: normal;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2973px;
+    width: 468px;
+}
+
+.desktop-overview-hobbies-ornament {
+    position: absolute;
+    display: flex;
+    height: 2.053px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 62px);
+    top: 2868.95px;
+    width: 351px;
+}
+
+.desktop-overview-hobbies-ornament-rotation {
+    flex: none;
+    rotate: -0.34deg;
+}
+
+.desktop-overview-hobbies-ornament-box {
+    height: 0;
+    position: relative;
+    width: 351.006px;
+}
+
+.desktop-overview-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 3715px;
+    width: 1512px;
+}
+
+.desktop-overview-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 3825px;
+    width: 337px;
+}
+
+.desktop-overview-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 3804px;
+}
+
+.desktop-overview-hobbies-floral {
+    position: absolute;
+    height: 722px;
+    left: calc(58.33% + 45px);
+    top: 2993px;
+    width: 612px;
+}
+
+.desktop-overview-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(75% - 37px);
+    top: 3679px;
+    width: 580px;
+}
+
+.desktop-overview-hobbies-frame {
+    position: absolute;
+    height: 190px;
+    left: calc(8.33% + 62px);
+    top: 3098px;
+    width: 182.297px;
+}
+
+.desktop-overview-hobbies-button-label {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 16px;
+    line-height: normal;
+    left: calc(8.33% + 101px);
+    font-style: normal;
+    font-size: 32px;
+    color: white;
+    top: 3333px;
+    width: 299px;
+}
+
+.desktop-overview-hobbies-button-arrow {
+    position: absolute;
+    display: flex;
+    height: 20.98px;
+    align-items: center;
+    justify-content: center;
+    left: calc(33.33% + 70px);
+    top: 3361px;
+    width: 40px;
+}
+
+.desktop-overview-hobbies-arrow-rotation {
+    flex: none;
+    rotate: -27.68deg;
+}
+
+.desktop-overview-hobbies-arrow-box {
+    height: 0;
+    position: relative;
+    width: 45.168px;
+}
+
+.desktop-overview-hobbies-arrow-inset {
+    position: absolute;
+    inset: -7.36px -2.21% -7.36px 0;
+}
+
+.desktop-dmju-nav-indicators {
+    position: absolute;
+    height: 144px;
+    left: 0;
+    top: 0;
+    width: 1512px;
+}
+
+.desktop-dmju-nav-projects-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1416px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 96px;
+    white-space: nowrap;
+}
+
+.desktop-dmju-nav-hobbies-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1037px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 96px;
+    white-space: nowrap;
+}
+
+.desktop-dmju-nav-home-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 140px;
+    left: 84px;
+    top: 39px;
+    width: 482px;
+}
+
+.desktop-dmju-nav-overview-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 634px;
+    top: 81px;
+    width: 140px;
+}
+
+.desktop-dmju-nav-projects-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 863px;
+    top: 81px;
+    width: 194px;
+}
+
+.desktop-dmju-nav-contact-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1093px;
+    top: 81px;
+    width: 148px;
+}
+
+.desktop-dmju-nav-hobbies-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1326px;
+    top: 81px;
+    width: 116px;
+}
+
+.desktop-overview-dmju-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 101px;
+    left: calc(8.33% + 55px);
+    top: 1749px;
+    width: 448px;
+}
+
+.desktop-overview-pigerne-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 101px;
+    left: calc(58.33% + 1px);
+    top: 1749px;
+    width: 448px;
+}
+
+.desktop-overview-art-nouveau-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 101px;
+    left: calc(8.33% + 55px);
+    top: 2548px;
+    width: 448px;
+}
+
+.desktop-overview-hobbies-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 101px;
+    left: calc(8.33% + 62px);
+    top: 3320px;
+    width: 448px;
+}
+
+.desktop-dmju-process-floral {
+    position: absolute;
+    display: flex;
+    height: 818.677px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: 1711px;
+    width: 241.292px;
+}
+
+.desktop-dmju-process-floral-box {
+    height: 817.533px;
+    position: relative;
+    width: 237.32px;
+}
+
+.desktop-dmju-process-floral-image {
+    position: absolute;
+    height: 179.83%;
+    left: -184.93%;
+    max-width: none;
+    top: -79.78%;
+    width: 348.94%;
+}
+
+.desktop-dmju-header-floral {
+    position: absolute;
+    display: flex;
+    height: 452.89px;
+    align-items: center;
+    justify-content: center;
+    left: -60px;
+    top: -10px;
+    width: 217.292px;
+}
+
+.desktop-dmju-hero-photo {
+    position: absolute;
+    height: 588px;
+    left: -60px;
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 392px;
+    width: 1596px;
+}
+
+.desktop-dmju-hero-photo-image {
+    position: absolute;
+    height: 267.93%;
+    left: 0;
+    max-width: none;
+    top: -27.18%;
+    width: 212.11%;
+}
+
+.desktop-dmju-project-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 94px;
+    line-height: normal;
+    left: calc(33.33% + 6px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 32px;
+    top: 271px;
+    width: 567px;
+}
+
+.desktop-dmju-title-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 42px);
+    top: 181px;
+    width: 331px;
+}
+
+.desktop-dmju-process-ornament {
+    position: absolute;
+    display: flex;
+    height: 2.111px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 20px);
+    top: 2197px;
+    width: 722px;
+}
+
+.desktop-dmju-process-ornament-box {
+    height: 0;
+    position: relative;
+    width: 722.003px;
+}
+
+.desktop-dmju-wireframes-ornament {
+    position: absolute;
+    display: flex;
+    height: 6.971px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 22px);
+    top: 2309px;
+    width: 1216px;
+}
+
+.desktop-dmju-wireframes-ornament-rotation {
+    flex: none;
+    rotate: 0.33deg;
+}
+
+.desktop-dmju-wireframes-ornament-box {
+    height: 0;
+    position: relative;
+    width: 1216.02px;
+}
+
+.desktop-dmju-research-copy {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 586px;
+    line-height: 0;
+    left: calc(8.33% + 35px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1058px;
+    width: 1203px;
+    white-space: pre-wrap;
+}
+
+.desktop-dmju-persona {
+    position: absolute;
+    height: 810px;
+    left: calc(8.33% + 22px);
+    top: 1310px;
+    width: 1215px;
+}
+
+.desktop-dmju-wireframes-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 71px;
+    line-height: normal;
+    left: calc(8.33% + 19px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2222px;
+    width: 1218px;
+}
+
+.desktop-dmju-process-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 227px;
+    line-height: normal;
+    left: 479.5px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 2141px;
+    width: 745px;
+}
+
+.desktop-dmju-lo-fi-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 21px;
+    line-height: normal;
+    left: calc(8.33% + 105.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2368px;
+    width: 199px;
+}
+
+.desktop-dmju-lo-fi-preview {
+    position: absolute;
+    height: 308px;
+    left: calc(8.33% + 22px);
+    top: 2405px;
+    width: 494px;
+}
+
+.desktop-dmju-lo-fi-image {
+    position: absolute;
+    height: 100.72%;
+    left: 0;
+    max-width: none;
+    top: -0.04%;
+    width: 100%;
+}
+
+.desktop-dmju-hi-fi-preview {
+    position: absolute;
+    height: 308px;
+    left: calc(50% + 113px);
+    top: 2405px;
+    width: 495px;
+}
+
+.desktop-dmju-hi-fi-image {
+    position: absolute;
+    height: 100.07%;
+    left: 0;
+    max-width: none;
+    top: -0.04%;
+    width: 121.74%;
+}
+
+.desktop-dmju-hi-fi-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 38px;
+    line-height: normal;
+    left: calc(50% + 196.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 2370px;
+    width: 285px;
+}
+
+.desktop-dmju-member-form-preview {
+    position: absolute;
+    height: 832px;
+    left: calc(8.33% + 22px);
+    top: 2942px;
+    width: 1216px;
+}
+
+.desktop-dmju-member-form-image {
+    position: absolute;
+    height: 253.16%;
+    left: -0.13%;
+    max-width: none;
+    top: 0;
+    width: 100.26%;
+}
+
+.desktop-dmju-prototype-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 108px;
+    line-height: normal;
+    left: calc(8.33% + 22px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2882px;
+    width: 1235px;
+}
+
+.desktop-dmju-role-copy {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 279px;
+    line-height: 0;
+    left: calc(8.33% + 22px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 4022px;
+    width: 1187px;
+    white-space: pre-wrap;
+}
+
+.desktop-dmju-role-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 23px;
+    line-height: normal;
+    left: 381.5px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 3937px;
+    width: 601px;
+}
+
+.desktop-dmju-role-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 22px);
+    top: 3991px;
+    width: 474px;
+}
+
+.desktop-dmju-result-ornament {
+    position: absolute;
+    display: flex;
+    height: 1px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 22px);
+    top: 4162px;
+    width: 845px;
+}
+
+.desktop-dmju-result-ornament-rotation {
+    flex: none;
+    rotate: -0.07deg;
+}
+
+.desktop-dmju-result-ornament-box {
+    height: 0;
+    position: relative;
+    width: 845.001px;
+}
+
+.desktop-dmju-project-link-position {
+    position: absolute;
+    background-color: #5a4f4f;
+    height: 44px;
+    left: calc(8.33% + 22px);
+    top: 4214px;
+    width: 494px;
+}
+
+.desktop-dmju-project-link-description {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 112px;
+    line-height: normal;
+    left: 492.5px;
+    font-style: normal;
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    top: 4283px;
+    width: 935px;
+}
+
+.desktop-dmju-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 4394px;
+    width: 1512px;
+}
+
+.desktop-dmju-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 4504px;
+    width: 337px;
+}
+
+.desktop-dmju-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 4483px;
+}
+
+.desktop-dmju-role-floral {
+    position: absolute;
+    height: 722px;
+    left: calc(58.33% + 42px);
+    top: 3672px;
+    width: 612px;
+}
+
+.desktop-dmju-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(66.67% + 89px);
+    top: 4358px;
+    width: 580px;
+}
+
+.desktop-header-artwork {
+    position: absolute;
+    height: 177px;
+    left: 84px;
+    top: 44px;
+    width: 1343px;
+}
+
+.desktop-pigerne-title-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 33px);
+    top: 184px;
+    width: 331px;
+}
+
+.desktop-pigerne-project-heading {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 43px;
+    line-height: normal;
+    left: calc(33.33% + 28px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 32px;
+    top: 221px;
+    width: 732px;
+}
+
+.desktop-pigerne-film-title-card {
+    position: absolute;
+    height: 639px;
+    left: 0;
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 315px;
+    width: 1512px;
+}
+
+.desktop-pigerne-film-title-image {
+    position: absolute;
+    height: 123.73%;
+    left: -7.96%;
+    max-width: none;
+    top: -16.57%;
+    width: 116.17%;
+}
+
+.desktop-pigerne-project-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    line-height: 0;
+    left: calc(8.33% + 23px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1022px;
+    width: 1216px;
+    white-space: pre-wrap;
+}
+
+.desktop-pigerne-planning-notes {
+    position: absolute;
+    height: 438px;
+    left: calc(16.67% - 1px);
+    top: 1275px;
+    width: 1010px;
+}
+
+.desktop-pigerne-storyboards-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 57px;
+    line-height: normal;
+    left: 251px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 1885px;
+    width: 274px;
+}
+
+.desktop-pigerne-storyboards-ornament {
+    position: absolute;
+    display: flex;
+    height: 1.008px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 2px);
+    top: 1938px;
+    width: 267px;
+}
+
+.desktop-pigerne-storyboards-ornament-rotation {
+    flex: none;
+    rotate: 0.22deg;
+}
+
+.desktop-pigerne-storyboards-ornament-box {
+    height: 0;
+    position: relative;
+    width: 267.002px;
+}
+
+.desktop-pigerne-storyboards-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 106px;
+    line-height: normal;
+    left: calc(8.33% + 4px);
+    font-style: normal;
+    font-size: 24px;
+    color: black;
+    top: 1964px;
+    width: 1254px;
+}
+
+.desktop-pigerne-storyboard-notes-sheet {
+    position: absolute;
+    height: 356px;
+    left: calc(8.33% + 4px);
+    top: 2065px;
+    width: 267px;
+}
+
+.desktop-pigerne-storyboard-screen-sheet {
+    position: absolute;
+    height: 383px;
+    left: calc(25% + 83px);
+    top: 2054px;
+    width: 287px;
+}
+
+.desktop-pigerne-storyboard-people-sheet {
+    position: absolute;
+    height: 386px;
+    left: calc(66.67% + 103px);
+    top: 2050px;
+    width: 289px;
+}
+
+.desktop-pigerne-storyboard-people-image {
+    position: absolute;
+    height: 100.25%;
+    left: -0.07%;
+    max-width: none;
+    top: -0.07%;
+    width: 100%;
+}
+
+.desktop-pigerne-storyboard-face-sheet {
+    position: absolute;
+    height: 397px;
+    left: calc(50% + 27px);
+    top: 2054px;
+    width: 298px;
+}
+
+.desktop-pigerne-filming-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 59px;
+    line-height: normal;
+    left: 258px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 2515px;
+    width: 274px;
+}
+
+.desktop-pigerne-filming-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 147px;
+    line-height: normal;
+    left: calc(8.33% + 22px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2615px;
+    width: 1216px;
+}
+
+.desktop-pigerne-behind-the-scenes {
+    position: absolute;
+    height: 180px;
+    left: calc(8.33% + 22px);
+    top: 2726px;
+    width: 351px;
+}
+
+.desktop-pigerne-filming-ornament {
+    position: absolute;
+    display: flex;
+    height: 2.05px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 22px);
+    top: 2568px;
+    width: 247px;
+}
+
+.desktop-pigerne-filming-ornament-rotation {
+    flex: none;
+    rotate: 0.48deg;
+}
+
+.desktop-pigerne-filming-ornament-box {
+    height: 0;
+    position: relative;
+    width: 247.008px;
+}
+
+.desktop-pigerne-field-still {
+    position: absolute;
+    height: 180px;
+    left: calc(66.67% + 22px);
+    top: 2727px;
+    width: 334px;
+}
+
+.desktop-pigerne-bicycle-still {
+    position: absolute;
+    height: 181px;
+    left: calc(33.33% + 75px);
+    top: 2726px;
+    width: 371px;
+}
+
+.desktop-pigerne-editing-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 42px;
+    line-height: normal;
+    left: 265px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 3000px;
+    width: 312px;
+}
+
+.desktop-pigerne-editing-copy {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 172px;
+    line-height: 0;
+    left: calc(8.33% + 22px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 3100px;
+    width: 1216px;
+    white-space: pre-wrap;
+}
+
+.desktop-pigerne-editing-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 22px);
+    top: 3052px;
+    width: 247px;
+}
+
+.desktop-pigerne-editing-preview {
+    position: absolute;
+    height: 397px;
+    left: calc(8.33% + 22px);
+    top: 3337px;
+    width: 514px;
+}
+
+.desktop-pigerne-editing-preview-image {
+    position: absolute;
+    height: 264.75%;
+    left: 0;
+    max-width: none;
+    top: 0;
+    width: 100%;
+}
+
+.desktop-pigerne-role-ornament {
+    position: absolute;
+    display: flex;
+    height: 3.112px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 22px);
+    top: 3827px;
+    width: 473.999px;
+}
+
+.desktop-pigerne-role-ornament-rotation {
+    flex: none;
+    rotate: -0.38deg;
+}
+
+.desktop-pigerne-role-ornament-box {
+    height: 0;
+    position: relative;
+    width: 474.009px;
+}
+
+.desktop-pigerne-role-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 82px;
+    line-height: normal;
+    left: 381px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 3776px;
+    width: 946px;
+}
+
+.desktop-pigerne-role-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 240px;
+    line-height: normal;
+    left: calc(8.33% + 22px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 3883px;
+    width: 1216px;
+}
+
+.desktop-pigerne-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 4030px;
+    width: 1512px;
+}
+
+.desktop-pigerne-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 4140px;
+    width: 337px;
+}
+
+.desktop-pigerne-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 4119px;
+}
+
+.desktop-pigerne-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(66.67% + 89px);
+    top: 3994px;
+    width: 580px;
+}
+
+.desktop-pigerne-header-floral {
+    position: absolute;
+    display: flex;
+    height: 537.511px;
+    align-items: center;
+    justify-content: center;
+    left: -33px;
+    top: -48px;
+    width: 455.785px;
+}
+
+.desktop-pigerne-header-floral-rotation,
+.desktop-contact-header-floral-rotation,
+.desktop-fritid-gallery-side-floral-rotation,
+.desktop-website-floral-rotation {
+    flex: none;
+    rotate: 179.81deg;
+}
+
+.desktop-pigerne-header-floral-box,
+.desktop-contact-header-floral-box,
+.desktop-fritid-gallery-side-floral-crop,
+.desktop-website-floral-box {
+    height: 536px;
+    position: relative;
+    width: 454px;
+}
+
+.desktop-pigerne-editing-floral {
+    position: absolute;
+    height: 1095px;
+    left: calc(41.67% + 74px);
+    top: 2935px;
+    width: 807px;
+}
+
+.desktop-pigerne-editing-floral-image,
+.desktop-wireframes-floral-image {
+    position: absolute;
+    height: 149.36%;
+    left: 12.76%;
+    max-width: none;
+    top: -50.1%;
+    width: 113.91%;
+}
+
+.desktop-nav-projects-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1416px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 101px;
+    white-space: nowrap;
+}
+
+.desktop-nav-hobbies-indicator {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Inter", Arial, sans-serif;
+    font-weight: 400;
+    line-height: normal;
+    left: 1037px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 17px;
+    top: 101px;
+    white-space: nowrap;
+}
+
+.desktop-nav-home-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 140px;
+    left: 84px;
+    top: 44px;
+    width: 482px;
+}
+
+.desktop-nav-overview-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 634px;
+    top: 86px;
+    width: 140px;
+}
+
+.desktop-nav-projects-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 863px;
+    top: 86px;
+    width: 194px;
+}
+
+.desktop-nav-contact-link {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1093px;
+    top: 86px;
+    width: 148px;
+}
+
+.desktop-nav-hobbies-button {
+    position: absolute;
+    background-color: rgba(90,79,79,0);
+    display: block;
+    cursor: pointer;
+    height: 57px;
+    left: 1326px;
+    top: 86px;
+    width: 116px;
+}
+
+.desktop-contact-header-ornament,
+.desktop-title-ornament {
+    position: absolute;
+    height: 0;
+    left: 159px;
+    top: 184px;
+    width: 331px;
+}
+
+.desktop-project-title {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 55px;
+    line-height: normal;
+    left: calc(33.33% + 64px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 32px;
+    top: 225px;
+    width: 915px;
+}
+
+.desktop-website-preview {
+    position: absolute;
+    height: 629px;
+    left: 0;
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,0.25);
+    top: 338px;
+    width: 1514px;
+}
+
+.desktop-website-preview-image {
+    position: absolute;
+    height: 146.11%;
+    left: -0.06%;
+    max-width: none;
+    top: -26.35%;
+    width: 100.11%;
+}
+
+.desktop-project-brief {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 84px;
+    line-height: normal;
+    left: 159px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1053px;
+    width: 1191px;
+}
+
+.desktop-project-process {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 146px;
+    line-height: 0;
+    left: 159px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 1162px;
+    width: 1172px;
+    white-space: pre-wrap;
+}
+
+.desktop-moodboard {
+    position: absolute;
+    height: 460px;
+    left: 159px;
+    top: 1333px;
+    width: 722px;
+}
+
+.desktop-moodboard-floral {
+    position: absolute;
+    height: 984px;
+    left: calc(50% + 32px);
+    top: 849px;
+    width: 725px;
+}
+
+.desktop-wireframes-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 139px;
+    line-height: normal;
+    left: calc(8.33% + 35px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2012px;
+    width: 1148px;
+}
+
+.desktop-wireframes-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 35px);
+    top: 1962px;
+    width: 254px;
+}
+
+.desktop-wireframe-intro-preview {
+    position: absolute;
+    height: 183px;
+    left: calc(8.33% + 35px);
+    top: 2105px;
+    width: 254px;
+}
+
+.desktop-wireframe-intro-image {
+    position: absolute;
+    height: 101.09%;
+    left: -0.6%;
+    max-width: none;
+    top: 0;
+    width: 101.68%;
+}
+
+.desktop-wireframe-columns-preview {
+    position: absolute;
+    height: 183px;
+    left: calc(33.33% + 123px);
+    top: 2105px;
+    width: 256px;
+}
+
+.desktop-wireframe-cards-preview {
+    position: absolute;
+    height: 183px;
+    left: calc(66.67% + 87px);
+    top: 2105px;
+    width: 254px;
+}
+
+.desktop-role-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    line-height: normal;
+    left: 395px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 2508px;
+    width: 750px;
+}
+
+.desktop-wireframes-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 144px;
+    line-height: normal;
+    left: 268.5px;
+    font-style: normal;
+    font-size: 48px;
+    color: black;
+    text-align: center;
+    top: 1912px;
+    width: 481px;
+}
+
+.desktop-role-ornament {
+    position: absolute;
+    display: flex;
+    height: 3px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 35px);
+    top: 2557px;
+    width: 488px;
+}
+
+.desktop-role-ornament-rotation {
+    flex: none;
+    rotate: -0.35deg;
+}
+
+.desktop-role-ornament-box {
+    height: 0;
+    position: relative;
+    width: 488.009px;
+}
+
+.desktop-role-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 210px;
+    line-height: normal;
+    left: calc(8.33% + 35px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 2591px;
+    width: 1188px;
+}
+
+.desktop-website-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 25px;
+    line-height: normal;
+    left: 307px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 2777px;
+    width: 628px;
+}
+
+.desktop-website-ornament {
+    position: absolute;
+    display: flex;
+    height: 6px;
+    align-items: center;
+    justify-content: center;
+    left: calc(8.33% + 36px);
+    top: 2822px;
+    width: 351px;
+}
+
+.desktop-website-ornament-rotation {
+    flex: none;
+    rotate: -0.98deg;
+}
+
+.desktop-website-ornament-box {
+    height: 0;
+    position: relative;
+    width: 351.051px;
+}
+
+.desktop-figma-link-position {
+    position: absolute;
+    background-color: #5a4f4f;
+    display: block;
+    cursor: pointer;
+    height: 80px;
+    left: calc(8.33% + 35px);
+    top: 2889px;
+    width: 488px;
+}
+
+.desktop-figma-link-description {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 35px;
+    line-height: normal;
+    left: calc(8.33% + 35px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 14px;
+    top: 2979px;
+    width: 515px;
+}
+
+.desktop-website-floral-left {
+    position: absolute;
+    display: flex;
+    height: 537.511px;
+    align-items: center;
+    justify-content: center;
+    left: -35px;
+    top: -64px;
+    width: 455.785px;
+}
+
+.desktop-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 3100px;
+    width: 1512px;
+}
+
+.desktop-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 3210px;
+    width: 337px;
+}
+
+.desktop-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 3189px;
+}
+
+.desktop-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(75% - 37px);
+    top: 3064px;
+    width: 580px;
+}
+
+.desktop-website-floral-right {
+    position: absolute;
+    height: 660px;
+    left: calc(58.33% + 71px);
+    top: 2440px;
+    width: 559px;
+}
+
+.desktop-wireframes-side-floral {
+    position: absolute;
+    display: flex;
+    height: 876.741px;
+    align-items: center;
+    justify-content: center;
+    left: -3.53px;
+    top: 1896.12px;
+    width: 647.415px;
+}
+
+.desktop-wireframes-side-floral-rotation {
+    flex: none;
+    rotate: 179.8deg;
+}
+
+.desktop-wireframes-side-floral-box {
+    height: 874.496px;
+    position: relative;
+    width: 644.365px;
+}
+
+.desktop-fritid-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 63px;
+    line-height: normal;
+    left: 306px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 302px;
+    width: 884px;
+}
+
+.desktop-fritid-gallery-ornament {
+    position: absolute;
+    height: 0;
+    left: 159px;
+    top: 351px;
+    width: 331px;
+}
+
+.desktop-fritid-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 225px;
+    line-height: 0;
+    left: 159px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 416px;
+    width: 1050px;
+    white-space: pre-wrap;
+}
+
+.desktop-fritid-glossy-pink-photo {
+    position: absolute;
+    display: flex;
+    height: 252.853px;
+    align-items: center;
+    justify-content: center;
+    left: 160.39px;
+    top: 633.98px;
+    width: 254.48px;
+}
+
+.desktop-fritid-glossy-pink-rotation {
+    scale: 1 -1;
+    flex: none;
+    rotate: 180deg;
+}
+
+.desktop-fritid-glossy-pink-crop {
+    height: 252.853px;
+    position: relative;
+    width: 254.48px;
+}
+
+.desktop-fritid-glossy-pink-image {
+    position: absolute;
+    height: 176.05%;
+    left: -12.04%;
+    max-width: none;
+    top: -19.34%;
+    width: 131.2%;
+}
+
+.desktop-fritid-gallery-top-floral {
+    position: absolute;
+    height: 714px;
+    left: calc(66.67% + 29px);
+    top: 98px;
+    width: 498px;
+}
+
+.desktop-contact-side-floral-image,
+.desktop-fritid-gallery-top-floral-image {
+    position: absolute;
+    height: 150.5%;
+    left: -0.01%;
+    max-width: none;
+    top: -50.45%;
+    width: 121.45%;
+}
+
+.desktop-fritid-gallery-side-floral {
+    position: absolute;
+    display: flex;
+    height: 537.511px;
+    align-items: center;
+    justify-content: center;
+    left: 0;
+    top: -9px;
+    width: 455.785px;
+}
+
+.desktop-fritid-pink-floral-photo {
+    position: absolute;
+    height: 252px;
+    left: calc(41.67% - 1px);
+    top: 634px;
+    width: 254px;
+}
+
+.desktop-fritid-pink-floral-image {
+    position: absolute;
+    height: 213.44%;
+    left: -14.32%;
+    max-width: none;
+    top: -58.31%;
+    width: 118.72%;
+}
+
+.desktop-fritid-blue-and-glitter-photo {
+    position: absolute;
+    left: calc(75% - 37px);
+    width: 254px;
+    height: 254px;
+    top: 634px;
+}
+
+.desktop-fritid-blue-and-glitter-image {
+    position: absolute;
+    height: 157.74%;
+    left: -8.43%;
+    max-width: none;
+    top: -57.45%;
+    width: 117.76%;
+}
+
+.desktop-fritid-neutral-almond-photo {
+    position: absolute;
+    left: calc(8.33% + 35px);
+    width: 254px;
+    height: 254px;
+    top: 1091px;
+}
+
+.desktop-fritid-neutral-almond-image {
+    position: absolute;
+    height: 195.05%;
+    left: -26.6%;
+    max-width: none;
+    top: -75.24%;
+    width: 146.73%;
+}
+
+.desktop-fritid-pink-square-photo {
+    position: absolute;
+    left: calc(75% - 37px);
+    width: 254px;
+    height: 254px;
+    top: 1091px;
+}
+
+.desktop-fritid-pink-square-image {
+    position: absolute;
+    height: 212.1%;
+    left: -6.47%;
+    max-width: none;
+    top: -56.04%;
+    width: 119.56%;
+}
+
+.desktop-fritid-red-and-white-photo {
+    position: absolute;
+    left: calc(41.67% - 1px);
+    width: 254px;
+    height: 254px;
+    top: 1091px;
+}
+
+.desktop-fritid-red-and-white-image {
+    position: absolute;
+    height: 190.33%;
+    left: -13.06%;
+    max-width: none;
+    top: -61.55%;
+    width: 143.05%;
+}
+
+.desktop-fritid-white-tips-photo {
+    position: absolute;
+    left: calc(8.33% + 35px);
+    width: 254px;
+    height: 254px;
+    top: 1549px;
+}
+
+.desktop-fritid-white-tips-image {
+    position: absolute;
+    height: 221.41%;
+    left: -25.14%;
+    max-width: none;
+    top: -44.43%;
+    width: 166.05%;
+}
+
+.desktop-fritid-soft-pink-photo {
+    position: absolute;
+    left: calc(41.67% - 1px);
+    width: 254px;
+    height: 254px;
+    top: 1549px;
+}
+
+.desktop-fritid-soft-pink-image {
+    position: absolute;
+    height: 263.92%;
+    left: -42.59%;
+    max-width: none;
+    top: -96.46%;
+    width: 197.94%;
+}
+
+.desktop-fritid-pastel-details-photo {
+    position: absolute;
+    left: calc(75% - 37px);
+    width: 254px;
+    height: 254px;
+    top: 1549px;
+}
+
+.desktop-fritid-pastel-details-image {
+    position: absolute;
+    height: 188.94%;
+    left: -22.49%;
+    max-width: none;
+    top: -54.31%;
+    width: 141.71%;
+}
+
+.desktop-fritid-cherry-details-photo {
+    position: absolute;
+    left: calc(8.33% + 35px);
+    width: 254px;
+    height: 254px;
+    top: 2007px;
+}
+
+.desktop-fritid-cherry-details-image {
+    position: absolute;
+    height: 214.37%;
+    left: -0.02%;
+    max-width: none;
+    top: -76.9%;
+    width: 120.58%;
+}
+
+.desktop-fritid-bright-pink-photo {
+    position: absolute;
+    left: calc(41.67% - 1px);
+    width: 254px;
+    height: 254px;
+    top: 2007px;
+}
+
+.desktop-fritid-bright-pink-image {
+    position: absolute;
+    height: 265.38%;
+    left: -18.57%;
+    max-width: none;
+    top: -102.82%;
+    width: 149.28%;
+}
+
+.desktop-fritid-pink-and-white-photo {
+    position: absolute;
+    left: calc(75% - 37px);
+    width: 254px;
+    height: 254px;
+    top: 2005px;
+}
+
+.desktop-fritid-pink-and-white-image {
+    position: absolute;
+    height: 269.6%;
+    left: -6.84%;
+    max-width: none;
+    top: -121.86%;
+    width: 151.65%;
+}
+
+.desktop-fritid-white-french-photo {
+    position: absolute;
+    left: calc(8.33% + 35px);
+    width: 254px;
+    height: 254px;
+    top: 2465px;
+}
+
+.desktop-fritid-white-french-image {
+    position: absolute;
+    height: 223.03%;
+    left: 0;
+    max-width: none;
+    top: -49.19%;
+    width: 125.45%;
+}
+
+.desktop-fritid-coral-pink-photo {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: calc(41.67% - 1px);
+    width: 254px;
+    height: 254px;
+    top: 2465px;
+}
+
+.desktop-fritid-coral-pink-rotation {
+    rotate: -90deg;
+    flex: none;
+}
+
+.desktop-fritid-coral-pink-crop {
+    position: relative;
+    width: 254px;
+    height: 254px;
+}
+
+.desktop-fritid-coral-pink-image {
+    position: absolute;
+    height: 206.36%;
+    left: -2.9%;
+    max-width: none;
+    top: -58.6%;
+    width: 116.07%;
+}
+
+.desktop-fritid-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 276px;
+    left: 0;
+    top: 2824px;
+    width: 1512px;
+}
+
+.desktop-fritid-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 62px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 2934px;
+    width: 337px;
+}
+
+.desktop-fritid-footer-mail-icon {
+    position: absolute;
+    left: 64px;
+    width: 97px;
+    height: 97px;
+    top: 2913px;
+}
+
+.desktop-fritid-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(75% - 37px);
+    top: 2788px;
+    width: 580px;
+}
+
+.desktop-fritid-footer-right-floral {
+    position: absolute;
+    height: 660px;
+    left: calc(58.33% + 71px);
+    top: 2164px;
+    width: 559px;
+}
+
+.desktop-fritid-footer-left-floral {
+    position: absolute;
+    display: flex;
+    height: 913.636px;
+    align-items: center;
+    justify-content: center;
+    left: -183px;
+    top: 1369px;
+    width: 780.152px;
+}
+
+.desktop-fritid-footer-left-floral-rotation {
+    flex: none;
+    rotate: -178.52deg;
+}
+
+.desktop-fritid-footer-left-floral-crop {
+    height: 894.355px;
+    position: relative;
+    width: 757.28px;
+}
+
+.desktop-contact-header-floral {
+    position: absolute;
+    display: flex;
+    height: 537.511px;
+    align-items: center;
+    justify-content: center;
+    left: -34px;
+    top: -30px;
+    width: 455.785px;
+}
+
+.desktop-contact-side-floral {
+    position: absolute;
+    height: 623px;
+    left: calc(66.67% + 72px);
+    top: 119px;
+    width: 435px;
+}
+
+.desktop-contact-heading {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Snell Roundhand", "Apple Chancery", cursive;
+    height: 67px;
+    line-height: normal;
+    left: 236px;
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 48px;
+    text-align: center;
+    top: 316px;
+    width: 214px;
+}
+
+.desktop-contact-intro {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 144px;
+    line-height: normal;
+    left: calc(8.33% + 35px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 411px;
+    width: 1247px;
+}
+
+.desktop-contact-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 51px;
+    line-height: 0;
+    left: calc(8.33% + 149px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    top: 491px;
+    width: 266px;
+}
+
+.desktop-contact-heading-ornament {
+    position: absolute;
+    height: 0;
+    left: calc(8.33% + 35px);
+    top: 367px;
+    width: 157px;
+}
+
+.desktop-contact-phone-icon {
+    position: absolute;
+    height: 69px;
+    left: 145px;
+    top: 606px;
+    width: 72px;
+}
+
+.desktop-contact-mail-icon {
+    position: absolute;
+    left: 156px;
+    width: 49px;
+    height: 49px;
+    top: 493px;
+}
+
+.desktop-contact-phone-position {
+    translate: -50% 0;
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 52px;
+    line-height: normal;
+    left: calc(8.33% + 223.5px);
+    font-style: normal;
+    color: #5a4f4f;
+    font-size: 24px;
+    text-align: center;
+    top: 623px;
+    width: 179px;
+}
+
+.desktop-contact-footer-background {
+    position: absolute;
+    background-color: #8b797a;
+    height: 278px;
+    left: 0;
+    top: 741px;
+    width: 1517px;
+}
+
+.desktop-contact-footer-email-position {
+    word-break: break-word;
+    position: absolute;
+    font-family: "Libertinus Serif Display", Georgia, serif;
+    height: 76px;
+    line-height: 0;
+    left: calc(8.33% + 70px);
+    font-style: normal;
+    font-size: 24px;
+    color: white;
+    top: 852px;
+    width: 337px;
+}
+
+.desktop-contact-footer-mail-icon {
+    position: absolute;
+    left: 67px;
+    width: 97px;
+    height: 97px;
+    top: 831px;
+}
+
+.desktop-contact-footer-monogram {
+    position: absolute;
+    height: 387px;
+    left: calc(75% - 29px);
+    top: 706px;
+    width: 580px;
+}
