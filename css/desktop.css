@@ -333,18 +333,19 @@
     font-family: "Snell Roundhand", "Apple Chancery", cursive;
     height: 170px;
     line-height: normal;
-    left: calc(25% + 109px);
+    inset-inline: 0;
+    text-align: center;
     font-style: normal;
     color: #5a4f4f;
     font-size: 96px;
     top: 2043px;
-    width: 779px;
 }
 
 .desktop-home-process-underline {
     position: absolute;
     height: 0;
-    left: calc(25% + 133.98px);
+    left: 50%;
+    translate: -50% 0;
     top: 2145.5px;
     width: 605.04px;
 }
@@ -694,9 +695,9 @@
 
 .desktop-home-footer-background {
     position: absolute;
-    background-color: #8b797a;
-    height: 276px;
     inset-inline: 0;
+    bottom: 0;
+    background-color: #8b797a;
     top: 2829px;
 }
 
@@ -1346,11 +1347,10 @@
 
 .desktop-overview-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 276px;
-    left: 0;
     top: 3715px;
-    width: 1512px;
 }
 
 .desktop-overview-footer-email-position {
@@ -1929,11 +1929,10 @@
 
 .desktop-dmju-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 276px;
-    left: 0;
     top: 4394px;
-    width: 1512px;
 }
 
 .desktop-dmju-footer-email-position {
@@ -2323,11 +2322,10 @@
 
 .desktop-pigerne-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 276px;
-    left: 0;
     top: 4030px;
-    width: 1512px;
 }
 
 .desktop-pigerne-footer-email-position {
@@ -2391,7 +2389,7 @@
 .desktop-pigerne-editing-floral {
     position: absolute;
     height: 1095px;
-    left: calc(41.67% + 74px);
+    right: 0;
     top: 2935px;
     width: 807px;
 }
@@ -2773,11 +2771,10 @@
 
 .desktop-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 276px;
-    left: 0;
     top: 3100px;
-    width: 1512px;
 }
 
 .desktop-footer-email-position {
@@ -3177,11 +3174,10 @@
 
 .desktop-fritid-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 276px;
-    left: 0;
     top: 2824px;
-    width: 1512px;
 }
 
 .desktop-fritid-footer-email-position {
@@ -3349,11 +3345,10 @@
 
 .desktop-contact-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 278px;
-    left: 0;
     top: 741px;
-    width: 1517px;
 }
 
 .desktop-contact-footer-email-position {

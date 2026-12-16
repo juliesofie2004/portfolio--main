@@ -269,18 +269,19 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
     font-family: "Snell Roundhand", "Apple Chancery", cursive;
     height: 43px;
     line-height: normal;
-    left: calc(12.5% + 13.75px);
+    inset-inline: 0;
+    text-align: center;
     font-style: normal;
     color: #5a4f4f;
     font-size: 40px;
     top: 1101px;
-    width: 779px;
 }
 
 .mobile-home-process-underline {
     position: absolute;
     height: 0;
-    left: calc(12.5% + 13.75px);
+    left: 50%;
+    translate: -50% 0;
     top: 1144px;
     width: 274px;
 }
@@ -626,9 +627,9 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-home-footer-background {
     position: absolute;
-    background-color: #8b797a;
-    height: 87px;
     inset-inline: 0;
+    bottom: 0;
+    background-color: #8b797a;
     top: 1840px;
 }
 
@@ -752,7 +753,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 .mobile-home-process-floral {
     position: absolute;
     height: 321px;
-    left: calc(37.5% + 27.25px);
+    right: 0;
     top: 1522px;
     width: 224px;
 }
@@ -1547,11 +1548,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-overview-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: 1px;
     top: 2154px;
-    width: 402px;
 }
 
 .mobile-overview-footer-monogram {
@@ -1653,7 +1653,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
     height: 337.258px;
     align-items: center;
     justify-content: center;
-    left: 3px;
+    left: 0;
     top: 28px;
     width: 114.308px;
 }
@@ -2072,11 +2072,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-dmju-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: 0;
     top: 1903px;
-    width: 402px;
 }
 
 .mobile-dmju-footer-monogram {
@@ -2510,11 +2509,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-pigerne-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: -3px;
     top: 2537px;
-    width: 405px;
 }
 
 .mobile-pigerne-footer-monogram {
@@ -2550,7 +2548,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 .mobile-pigerne-role-floral {
     position: absolute;
     height: 285px;
-    left: calc(37.5% + 38.25px);
+    right: 0;
     top: 2252px;
     width: 210px;
 }
@@ -2815,7 +2813,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 .mobile-role-floral {
     position: absolute;
     height: 285px;
-    left: calc(37.5% + 41.25px);
+    right: 0;
     top: 738px;
     width: 210px;
 }
@@ -2899,11 +2897,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: 0;
     top: 1721px;
-    width: 402px;
 }
 
 .mobile-footer-monogram {
@@ -3339,11 +3336,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-fritid-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: 0;
     top: 1431px;
-    width: 402px;
 }
 
 .mobile-fritid-footer-monogram {
@@ -3511,11 +3507,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 
 .mobile-contact-footer-background {
     position: absolute;
+    inset-inline: 0;
+    bottom: 0;
     background-color: #8b797a;
-    height: 87px;
-    left: 0;
     top: 490px;
-    width: 402px;
 }
 
 .mobile-contact-footer-monogram {
