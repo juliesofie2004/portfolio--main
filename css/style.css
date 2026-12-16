@@ -293,9 +293,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
 .mobile-home-portrait {
     position: absolute;
     height: 204px;
-    left: 0;
+    inset-inline: 0;
     top: 115px;
-    width: 402px;
 }
 
 .mobile-home-portrait-image {
@@ -629,9 +628,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid #5a4f4f; outline-offs
     position: absolute;
     background-color: #8b797a;
     height: 87px;
-    left: 0;
+    inset-inline: 0;
     top: 1840px;
-    width: 402px;
 }
 
 .mobile-home-footer-monogram {
